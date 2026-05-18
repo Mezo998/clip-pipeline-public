@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Clip Pipeline</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 22px; line-height: 1.65; color: #1a1a1a; background: #fff; }
+  h1 { font-size: 1.7rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  code { background: #f0f0f0; padding: 1px 5px; border-radius: 3px; font-size: 0.9em; }
+  .updated { color: #666; font-style: italic; margin-top: 0; }
+  a { color: #0969da; }
+  ul { padding-left: 1.3rem; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Clip Pipeline</h1>
+<p class="updated">Last updated: 18 May 2026</p>
+<p>Clip Pipeline ("the App") is a personal, single-operator automation tool. It is
+operated privately by its owner and is not offered as a public service. This
+policy explains what data the App handles.</p>
+
+<h2>Who this applies to</h2>
+<p>The App is used by a single operator (the repository owner) to publish content
+to that operator's own social media accounts. It has no public users and does not
+collect data from anyone other than the operator.</p>
+
+<h2>What the App accesses</h2>
+<p>When the operator connects a TikTok account, the App uses TikTok's official
+OAuth flow to obtain an access token and refresh token scoped to:</p>
+<ul>
+<li><code>user.info.basic</code> — to identify the connected account.</li>
+<li><code>video.upload</code> — to upload videos to the operator's own TikTok
+inbox as <strong>drafts</strong>. The operator manually reviews and publishes each
+draft from the TikTok app. The App never posts publicly on its own.</li>
+</ul>
+<p>The App also processes short video clips sourced from public Twitch clips,
+which it renders into short-form videos and uploads.</p>
+
+<h2>How data is stored</h2>
+<ul>
+<li>OAuth tokens are stored in the operator's own private database (Supabase) and
+are used only to authenticate upload requests to the platform APIs.</li>
+<li>Video files are processed transiently and are not retained long-term.</li>
+<li>The App stores no personal data about TikTok users other than the operator's
+own connected-account identifiers.</li>
+</ul>
+
+<h2>Data sharing</h2>
+<p>The App does not sell, rent, or share any data with third parties. Data flows
+only between the operator's own infrastructure and the official platform APIs.</p>
+
+<h2>Data retention and deletion</h2>
+<p>The operator can revoke the App's access at any time from TikTok's
+<strong>Settings &rarr; Security &rarr; Apps and websites</strong>. Revoking access
+invalidates the stored tokens. The operator may also delete the stored tokens
+directly from their database.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be raised via this project's public GitHub
+repository: <a href="https://github.com/Mezo998/clip-pipeline-public/issues">https://github.com/Mezo998/clip-pipeline-public/issues</a>.</p>
+</body>
+</html>
